@@ -1,0 +1,778 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>HTML, CSS & Bootstrap Q&A (English + Malayalam)</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    :root{
+      --bg:#f6f8fb;
+      --card:#ffffff;
+      --accent:#0b5f8a;
+      --muted:#4b5563;
+    }
+    body{
+      margin:0;
+      font-family: "Segoe UI", Roboto, "Noto Sans", Arial, sans-serif;
+      background:var(--bg);
+      color:#111827;
+      line-height:1.5;
+      padding:24px;
+    }
+    header{
+      text-align:center;
+      margin-bottom:18px;
+    }
+    h1{
+      margin:4px 0 6px;
+      font-size:20px;
+      color:var(--accent);
+    }
+    p.subtitle{
+      margin:0;
+      color:var(--muted);
+      font-size:13px;
+    }
+    .container{
+      max-width:960px;
+      margin:18px auto;
+    }
+    .qa{
+      background:var(--card);
+      border-radius:10px;
+      padding:14px 16px;
+      box-shadow:0 6px 18px rgba(15,23,42,0.06);
+      margin-bottom:12px;
+      border:1px solid rgba(15,23,42,0.04);
+      overflow-wrap:break-word;
+    }
+    .qtop{
+      display:flex;
+      gap:12px;
+      flex-wrap:wrap;
+      align-items:baseline;
+    }
+    .qeng{
+      font-weight:700;
+      color:var(--accent);
+    }
+    .qmal{
+      font-style:italic;
+      color:#0b7a4a;
+      font-weight:600;
+    }
+    .ans{
+      margin-top:8px;
+      padding-top:8px;
+      border-top:1px dashed rgba(15,23,42,0.06);
+      color:#111827;
+    }
+    .ans b{color:#0b3f57;}
+    .ans .mal{display:block; margin-top:6px; color:#0b5f3f;}
+    /* small screens */
+    @media (max-width:600px){
+      body{padding:12px;}
+      .container{padding:0 6px;}
+      .qeng{font-size:15px;}
+      .qmal{font-size:13px;}
+    }
+    /* subtle alternating accent */
+    .qa:nth-child(odd){border-left:6px solid rgba(11,95,138,0.06);}
+    .qa:nth-child(even){border-left:6px solid rgba(11,95,138,0.03);}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>HTML, CSS & Bootstrap — Q&amp;A (English &amp; Malayalam)</h1>
+    <p class="subtitle">57 short interview-style Q&amp;A in simple Malayalam — vertical format for easy reading & sharing</p>
+  </header>
+
+  <main class="container">
+
+    <!-- Q1 -->
+    <section class="qa">
+      <div class="qtop">
+        <div class="qeng">Q1 (English): What is HTML?</div>
+        <div class="qmal">Q1 (Malayalam): HTML എന്താണ്?</div>
+      </div>
+      <div class="ans">
+        <b>Answer (English):</b> HTML is the standard markup language used to create web pages.<br>
+        <span class="mal"><b>Answer (Malayalam):</b> HTML വെബ് പേജുകൾ ഉണ്ടാക്കാൻ ഉപയോഗിക്കുന്ന markup language ആണ്.</span>
+      </div>
+    </section>
+
+    <!-- Q2 -->
+    <section class="qa">
+      <div class="qtop">
+        <div class="qeng">Q2 (English): What are HTML tags?</div>
+        <div class="qmal">Q2 (Malayalam): HTML ടാഗുകൾ എന്താണ്?</div>
+      </div>
+      <div class="ans">
+        <b>Answer (English):</b> Tags are keywords enclosed in angle brackets &lt; &gt; that define HTML elements.<br>
+        <span class="mal"><b>Answer (Malayalam):</b> ടാഗുകൾ &lt; &gt; ഉള്ളിൽ വരുന്ന keywords ആണ്; HTML elements നിർവചിക്കാൻ ഉപയോഗിക്കുന്നു.</span>
+      </div>
+    </section>
+
+    <!-- Q3 -->
+    <section class="qa">
+      <div class="qtop">
+        <div class="qeng">Q3 (English): What is CSS?</div>
+        <div class="qmal">Q3 (Malayalam): CSS എന്താണ്?</div>
+      </div>
+      <div class="ans">
+        <b>Answer (English):</b> CSS is used to style and design HTML elements.<br>
+        <span class="mal"><b>Answer (Malayalam):</b> CSS HTML elements-നെ style ചെയ്യാനും design ചെയ്യാനും ഉപയോഗിക്കുന്നു.</span>
+      </div>
+    </section>
+
+    <!-- Q4 -->
+    <section class="qa">
+      <div class="qtop">
+        <div class="qeng">Q4 (English): Types of CSS?</div>
+        <div class="qmal">Q4 (Malayalam): CSS-ന്റെ types ഏവ?</div>
+      </div>
+      <div class="ans">
+        <b>Answer (English):</b> Inline, Internal, External CSS.<br>
+        <span class="mal"><b>Answer (Malayalam):</b> Inline, Internal, External CSS ആണ്.</span>
+      </div>
+    </section>
+
+    <!-- Q5 -->
+    <section class="qa">
+      <div class="qtop">
+        <div class="qeng">Q5 (English): What is Inline CSS?</div>
+        <div class="qmal">Q5 (Malayalam): Inline CSS എന്താണ്?</div>
+      </div>
+      <div class="ans">
+        <b>Answer (English):</b> CSS applied directly inside an HTML element using the <code>style</code> attribute.<br>
+        <span class="mal"><b>Answer (Malayalam):</b> Inline CSS HTML element-ന്റെ ഉള്ളിൽ <code>style</code> ഉപയോഗിച്ച് എഴുതുന്നതാണ്.</span>
+      </div>
+    </section>
+
+    <!-- Q6 -->
+    <section class="qa">
+      <div class="qtop">
+        <div class="qeng">Q6 (English): What is Internal CSS?</div>
+        <div class="qmal">Q6 (Malayalam): Internal CSS എന്താണ്?</div>
+      </div>
+      <div class="ans">
+        <b>Answer (English):</b> CSS written inside a &lt;style&gt; tag in the &lt;head&gt; section.<br>
+        <span class="mal"><b>Answer (Malayalam):</b> Internal CSS &lt;head&gt;-ൽ &lt;style&gt; ടാഗിനകം എഴുതുന്നതാണ്.</span>
+      </div>
+    </section>
+
+    <!-- Q7 -->
+    <section class="qa">
+      <div class="qtop">
+        <div class="qeng">Q7 (English): What is External CSS?</div>
+        <div class="qmal">Q7 (Malayalam): External CSS എന്താണ്?</div>
+      </div>
+      <div class="ans">
+        <b>Answer (English):</b> CSS written in a separate .css file and linked using &lt;link&gt;.<br>
+        <span class="mal"><b>Answer (Malayalam):</b> External CSS ഒരു വേറെ .css ഫയലിൽ എഴുതി &lt;link&gt; വഴി ബന്ധിപ്പിക്കുന്നത് ആണ്.</span>
+      </div>
+    </section>
+
+    <!-- Q8 -->
+    <section class="qa">
+      <div class="qtop">
+        <div class="qeng">Q8 (English): What is Bootstrap?</div>
+        <div class="qmal">Q8 (Malayalam): Bootstrap എന്താണ്?</div>
+      </div>
+      <div class="ans">
+        <b>Answer (English):</b> Bootstrap is a free, open-source CSS framework to design responsive websites quickly.<br>
+        <span class="mal"><b>Answer (Malayalam):</b> Bootstrap ഒരു free, open-source CSS framework ആണ്; responsive websites പെട്ടെന്ന് design ചെയ്യാൻ സഹായിക്കുന്നു.</span>
+      </div>
+    </section>
+
+    <!-- Q9 -->
+    <section class="qa">
+      <div class="qtop">
+        <div class="qeng">Q9 (English): Why use Bootstrap?</div>
+        <div class="qmal">Q9 (Malayalam): Bootstrap എന്തിന്?</div>
+      </div>
+      <div class="ans">
+        <b>Answer (English):</b> It saves time with ready-made responsive design classes and components.<br>
+        <span class="mal"><b>Answer (Malayalam):</b> Ready-made responsive classes/components കൊണ്ട് സമയം ലാഭിക്കാനും consistent look കിട്ടാനും സഹായിക്കുന്നു.</span>
+      </div>
+    </section>
+
+    <!-- Q10 -->
+    <section class="qa">
+      <div class="qtop">
+        <div class="qeng">Q10 (English): What is a Framework?</div>
+        <div class="qmal">Q10 (Malayalam): Framework എന്താണ്?</div>
+      </div>
+      <div class="ans">
+        <b>Answer (English):</b> A framework is a predefined structure that provides tools, rules, and skeleton for building applications.<br>
+        <span class="mal"><b>Answer (Malayalam):</b> Framework ഒരു predefined structure ആണ്; applications ഉണ്ടാക്കാൻ rules, tools, skeleton എന്നിവ നൽകുന്നു.</span>
+      </div>
+    </section>
+
+    <!-- Q11 -->
+    <section class="qa">
+      <div class="qtop">
+        <div class="qeng">Q11 (English): What is a Library?</div>
+        <div class="qmal">Q11 (Malayalam): Library എന്താണ്?</div>
+      </div>
+      <div class="ans">
+        <b>Answer (English):</b> A library is a collection of reusable code/functions that can be called anytime.<br>
+        <span class="mal"><b>Answer (Malayalam):</b> Library reusable code/functions-കളുടെ ഒരു collection ആണ്; ആവശ്യമുള്ളപ്പോൾ വിളിച്ച് ഉപയോഗിക്കാം.</span>
+      </div>
+    </section>
+
+    <!-- Q12 -->
+    <section class="qa">
+      <div class="qtop">
+        <div class="qeng">Q12 (English): Difference between Framework and Library?</div>
+        <div class="qmal">Q12 (Malayalam): Framework-നും Library-നും തമ്മിലുള്ള വ്യത്യാസം എന്ത്?</div>
+      </div>
+      <div class="ans">
+        <b>Answer (English):</b> Framework controls the flow of your project (it calls your code). A library gives functions but you control the flow (you call the library).<br>
+        <span class="mal"><b>Answer (Malayalam):</b> Framework project-ന്റെ flow നിയന്ത്രിക്കും; Library functions കൊടുക്കും, പക്ഷേ നിയന്ത്രണം നിനക്കാണ്.</span>
+      </div>
+    </section>
+
+    <!-- Q13 -->
+    <section class="qa">
+      <div class="qtop">
+        <div class="qeng">Q13 (English): What is z-index in CSS?</div>
+        <div class="qmal">Q13 (Malayalam): CSS-ൽ z-index എന്താണ്?</div>
+      </div>
+      <div class="ans">
+        <b>Answer (English):</b> z-index is a CSS property that controls stacking order of elements (which appears on top when elements overlap).<br>
+        <span class="mal"><b>Answer (Malayalam):</b> z-index elements ഒന്നു മറുകിൽ വന്നാൽ ഏത് മുന്നിലും ഏത് പിന്നിലും വരണമെന്ന് തീരുമാനിക്കുന്ന CSS property ആണ്; വലിയ മൂല്യം മുകളിൽ കാണിക്കും.</span>
+      </div>
+    </section>
+
+    <!-- Q14 -->
+    <section class="qa">
+      <div class="qtop">
+        <div class="qeng">Q14 (English): What are attributes in HTML?</div>
+        <div class="qmal">Q14 (Malayalam): HTML attributes എന്താണ്?</div>
+      </div>
+      <div class="ans">
+        <b>Answer (English):</b> Extra information added inside a tag to define element properties (like id, class, src).<br>
+        <span class="mal"><b>Answer (Malayalam):</b> Attributes ടാഗിനകത്ത് കൊടുക്കുന്ന properties ആണ്; ഉദാ: id, class, src, href.</span>
+      </div>
+    </section>
+
+    <!-- Q15 -->
+    <section class="qa">
+      <div class="qtop">
+        <div class="qeng">Q15 (English): What is id attribute?</div>
+        <div class="qmal">Q15 (Malayalam): id attribute എന്താണ്?</div>
+      </div>
+      <div class="ans">
+        <b>Answer (English):</b> A unique identifier for an element (should be unique per page).<br>
+        <span class="mal"><b>Answer (Malayalam):</b> ഒരു element-നെ uniquely തിരിച്ചറിയാൻ id കൊടുക്കുന്നു; ഓരോ id വെബ് പേജിൽ മാത്രം വേണം.</span>
+      </div>
+    </section>
+
+    <!-- Q16 -->
+    <section class="qa">
+      <div class="qtop">
+        <div class="qeng">Q16 (English): What is class attribute?</div>
+        <div class="qmal">Q16 (Malayalam): class attribute എന്താണ്?</div>
+      </div>
+      <div class="ans">
+        <b>Answer (English):</b> Defines one or more classes for styling multiple elements; can be reused.<br>
+        <span class="mal"><b>Answer (Malayalam):</b> ഒരേ style പല elements-നും കൊടുക്കാൻ class attribute ഉപയോഗിക്കുന്നു; ഇത് reuse ചെയ്യാവുന്നതാണ്.</span>
+      </div>
+    </section>
+
+    <!-- Q17 -->
+    <section class="qa">
+      <div class="qtop">
+        <div class="qeng">Q17 (English): What is src attribute?</div>
+        <div class="qmal">Q17 (Malayalam): src attribute എന്താണ്?</div>
+      </div>
+      <div class="ans">
+        <b>Answer (English):</b> It specifies the source of an image, video, or script.<br>
+        <span class="mal"><b>Answer (Malayalam):</b> Image, video, script മുതലായവയുടെ source URL നൽകാൻ src attribute ആണ്.</span>
+      </div>
+    </section>
+
+    <!-- Q18 -->
+    <section class="qa">
+      <div class="qtop">
+        <div class="qeng">Q18 (English): What is href attribute?</div>
+        <div class="qmal">Q18 (Malayalam): href attribute എന്താണ്?</div>
+      </div>
+      <div class="ans">
+        <b>Answer (English):</b> It specifies the URL for a link (anchor &lt;a&gt;).<br>
+        <span class="mal"><b>Answer (Malayalam):</b> Link-ന്റെ URL കൊടുക്കാൻ href attribute ആണ്.</span>
+      </div>
+    </section>
+
+    <!-- Q19 -->
+    <section class="qa">
+      <div class="qtop">
+        <div class="qeng">Q19 (English): Difference between &lt;div&gt; and &lt;span&gt;?</div>
+        <div class="qmal">Q19 (Malayalam): &lt;div&gt;-നും &lt;span&gt;-നും വ്യത്യാസം?</div>
+      </div>
+      <div class="ans">
+        <b>Answer (English):</b> &lt;div&gt; is block-level, &lt;span&gt; is inline-level.<br>
+        <span class="mal"><b>Answer (Malayalam):</b> &lt;div&gt; block-level ആണ് (പുതിയ വരി തുടങ്ങും), &lt;span&gt; inline ആണ് (തലത്തിൽ തുടരും).</span>
+      </div>
+    </section>
+
+    <!-- Q20 -->
+    <section class="qa">
+      <div class="qtop">
+        <div class="qeng">Q20 (English): What is &lt;br&gt; tag?</div>
+        <div class="qmal">Q20 (Malayalam): &lt;br&gt; ടാഗ് എന്താണ്?</div>
+      </div>
+      <div class="ans">
+        <b>Answer (English):</b> Used to insert a line break.<br>
+        <span class="mal"><b>Answer (Malayalam):</b> പുതിയ വരി (line break) insert ചെയ്യാൻ &lt;br&gt; ഉപയോഗിക്കുന്നു.</span>
+      </div>
+    </section>
+
+    <!-- Q21 -->
+    <section class="qa">
+      <div class="qtop">
+        <div class="qeng">Q21 (English): What is &lt;hr&gt; tag?</div>
+        <div class="qmal">Q21 (Malayalam): &lt;hr&gt; ടാഗ് എന്താണ്?</div>
+      </div>
+      <div class="ans">
+        <b>Answer (English):</b> Used to insert a horizontal line (thematic break).<br>
+        <span class="mal"><b>Answer (Malayalam):</b> Horizontal rule ലേക്ക് &lt;hr&gt; ഉപയോഗിക്കുന്നു; ചിലപ്പോൾ സെക്ഷൻ വിഭജിക്കാൻ.</span>
+      </div>
+    </section>
+
+    <!-- Q22 -->
+    <section class="qa">
+      <div class="qtop">
+        <div class="qeng">Q22 (English): Difference between &lt;ol&gt; and &lt;ul&gt;?</div>
+        <div class="qmal">Q22 (Malayalam): &lt;ol&gt;-നും &lt;ul&gt;-നും വ്യത്യാസം?</div>
+      </div>
+      <div class="ans">
+        <b>Answer (English):</b> &lt;ol&gt; = ordered (numbered) list, &lt;ul&gt; = unordered (bulleted) list.<br>
+        <span class="mal"><b>Answer (Malayalam):</b> &lt;ol&gt; നമ്പറുകൾ ഉള്ള ലിസ്റ്റ്; &lt;ul&gt; bullet (dot) ലിസ്റ്റ്.</span>
+      </div>
+    </section>
+
+    <!-- Q23 -->
+    <section class="qa">
+      <div class="qtop">
+        <div class="qeng">Q23 (English): What are &lt;dl&gt;, &lt;dt&gt;, &lt;dd&gt; tags?</div>
+        <div class="qmal">Q23 (Malayalam): &lt;dl&gt;, &lt;dt&gt;, &lt;dd&gt; ടാഗുകൾ എന്താണ്?</div>
+      </div>
+      <div class="ans">
+        <b>Answer (English):</b> &lt;dl&gt; = Definition List, &lt;dt&gt; = Definition Term, &lt;dd&gt; = Definition Description.<br>
+        <span class="mal"><b>Answer (Malayalam):</b> &lt;dl&gt; ഡെഫിനിഷൻ ലിസ്റ്റ്; &lt;dt&gt; പദം; &lt;dd&gt; അതിന്റെ വിവരണം.</span>
+      </div>
+    </section>
+
+    <!-- Q24 -->
+    <section class="qa">
+      <div class="qtop">
+        <div class="qeng">Q24 (English): What is a pseudo-class in CSS?</div>
+        <div class="qmal">Q24 (Malayalam): CSS-ൽ pseudo-class എന്താണ്?</div>
+      </div>
+      <div class="ans">
+        <b>Answer (English):</b> A keyword added to selectors to style elements in special states (e.g., :hover, :focus, :active).<br>
+        <span class="mal"><b>Answer (Malayalam):</b> എലമെന്റിന്റെ പ്രത്യേക അവസ്ഥകൾ (hover, focus) style ചെയ്യാൻ pseudo-class ഉപയോഗിക്കുന്നു.</span>
+      </div>
+    </section>
+
+    <!-- Q25 -->
+    <section class="qa">
+      <div class="qtop">
+        <div class="qeng">Q25 (English): Difference between Inline, Internal, and External CSS?</div>
+        <div class="qmal">Q25 (Malayalam): Inline, Internal, External CSS-ന്റെ വ്യത്യാസം എന്ത്?</div>
+      </div>
+      <div class="ans">
+        <b>Answer (English):</b> Inline = style attribute on element; Internal = &lt;style&gt; in head; External = separate .css file linked via &lt;link&gt;.<br>
+        <span class="mal"><b>Answer (Malayalam):</b> Inline = element-ൽ style attribute; Internal = &lt;style&gt; head-ൽ; External = .css ഫയൽ &lt;link&gt; വഴി.</span>
+      </div>
+    </section>
+
+    <!-- Q26 -->
+    <section class="qa">
+      <div class="qtop">
+        <div class="qeng">Q26 (English): What is a CSS class selector?</div>
+        <div class="qmal">Q26 (Malayalam): CSS class selector എന്താണ്?</div>
+      </div>
+      <div class="ans">
+        <b>Answer (English):</b> It selects elements with a specific class using `.classname`.<br>
+        <span class="mal"><b>Answer (Malayalam):</b> `.classname` ഉപയോഗിച്ച് class ഉള്ള elements തിരഞ്ഞെടുക്കുന്നു.</span>
+      </div>
+    </section>
+
+    <!-- Q27 -->
+    <section class="qa">
+      <div class="qtop">
+        <div class="qeng">Q27 (English): What is a CSS id selector?</div>
+        <div class="qmal">Q27 (Malayalam): CSS id selector എന്താണ്?</div>
+      </div>
+      <div class="ans">
+        <b>Answer (English):</b> It selects an element with a specific id using `#idname`.<br>
+        <span class="mal"><b>Answer (Malayalam):</b> `#idname` ഉപയോഗിച്ച് id ഉള്ള element തിരഞ്ഞെടുക്കുന്നു (unique ആയിരിക്കും).</span>
+      </div>
+    </section>
+
+    <!-- Q28 -->
+    <section class="qa">
+      <div class="qtop">
+        <div class="qeng">Q28 (English): Difference between relative, absolute, and fixed positioning?</div>
+        <div class="qmal">Q28 (Malayalam): CSS-ൽ relative, absolute, fixed position വ്യത്യാസം?</div>
+      </div>
+      <div class="ans">
+        <b>Answer (English):</b> Relative = offsets from normal position; Absolute = positioned relative to nearest positioned ancestor; Fixed = positioned relative to viewport (stays on screen).<br>
+        <span class="mal"><b>Answer (Malayalam):</b> Relative = സാധാരണ സ്ഥിതിയോട് ബന്ധിച്ച് മാറ്റം; Absolute = അടുത്ത positioned parent-നോട്; Fixed = സ്ക്രീനുമായുള്ള ബന്ധം.</span>
+      </div>
+    </section>
+
+    <!-- Q29 -->
+    <section class="qa">
+      <div class="qtop">
+        <div class="qeng">Q29 (English): Difference between inline and block elements?</div>
+        <div class="qmal">Q29 (Malayalam): Inline-നും Block elements-നും വ്യത്യാസം?</div>
+      </div>
+      <div class="ans">
+        <b>Answer (English):</b> Block elements start on a new line and take full width; inline elements flow in the same line and take only needed width.<br>
+        <span class="mal"><b>Answer (Malayalam):</b> Block പുതിയ വരിയിൽ തുടങ്ങും, മുഴുവൻ വീതിയെടുക്കും; Inline അതേ വരിയിൽ തുടരും, ചെറിയ വീതി മാത്രം എടുക്കും.</span>
+      </div>
+    </section>
+
+    <!-- Q30 -->
+    <section class="qa">
+      <div class="qtop">
+        <div class="qeng">Q30 (English): Examples of block elements?</div>
+        <div class="qmal">Q30 (Malayalam): Block elements ഉദാഹരണങ്ങൾ?</div>
+      </div>
+      <div class="ans">
+        <b>Answer (English):</b> &lt;div&gt;, &lt;p&gt;, &lt;h1&gt;–&lt;h6&gt;, &lt;ul&gt;, &lt;ol&gt;.<br>
+        <span class="mal"><b>Answer (Malayalam):</b> &lt;div&gt;, &lt;p&gt;, &lt;h1&gt;–&lt;h6&gt;, &lt;ul&gt;, &lt;ol&gt;.</span>
+      </div>
+    </section>
+
+    <!-- Q31 -->
+    <section class="qa">
+      <div class="qtop">
+        <div class="qeng">Q31 (English): Examples of inline elements?</div>
+        <div class="qmal">Q31 (Malayalam): Inline elements ഉദാഹരണങ്ങൾ?</div>
+      </div>
+      <div class="ans">
+        <b>Answer (English):</b> &lt;span&gt;, &lt;a&gt;, &lt;img&gt;, &lt;b&gt;, &lt;i&gt;.<br>
+        <span class="mal"><b>Answer (Malayalam):</b> &lt;span&gt;, &lt;a&gt;, &lt;img&gt;, &lt;b&gt;, &lt;i&gt;.</span>
+      </div>
+    </section>
+
+    <!-- Q32 -->
+    <section class="qa">
+      <div class="qtop">
+        <div class="qeng">Q32 (English): What is responsive design?</div>
+        <div class="qmal">Q32 (Malayalam): Responsive design എന്താണ്?</div>
+      </div>
+      <div class="ans">
+        <b>Answer (English):</b> A design that adapts to different screen sizes and devices.<br>
+        <span class="mal"><b>Answer (Malayalam):</b> വ്യത്യസ്ത സ്ക്രീൻ വലുപ്പങ്ങൾക്ക് അനുസരിച്ച് ലെയൗട്ട് മാറ്റി കാണിക്കുക.</span>
+      </div>
+    </section>
+
+    <!-- Q33 -->
+    <section class="qa">
+      <div class="qtop">
+        <div class="qeng">Q33 (English): What are media queries in CSS?</div>
+        <div class="qmal">Q33 (Malayalam): CSS-ൽ media queries എന്താണ്?</div>
+      </div>
+      <div class="ans">
+        <b>Answer (English):</b> CSS rules that apply based on device features like screen width (used for responsive design).<br>
+        <span class="mal"><b>Answer (Malayalam):</b> സ്ക്രീൻ സൈസ്/ഡിവൈസ് അടിസ്ഥാനമാക്കി CSS നിബന്ധനകൾ ഏർപ്പെടുത്തുക.</span>
+      </div>
+    </section>
+
+    <!-- Q34 -->
+    <section class="qa">
+      <div class="qtop">
+        <div class="qeng">Q34 (English): Example of a media query?</div>
+        <div class="qmal">Q34 (Malayalam): Media query ഉദാഹരണം?</div>
+      </div>
+      <div class="ans">
+        <b>Answer (English):</b> <code>@media (max-width: 600px) { body { font-size: 14px; } }</code><br>
+        <span class="mal"><b>Answer (Malayalam):</b> <code>@media (max-width: 600px) { body { font-size: 14px; } }</code></span>
+      </div>
+    </section>
+
+    <!-- Q35 -->
+    <section class="qa">
+      <div class="qtop">
+        <div class="qeng">Q35 (English): What is Bootstrap Grid System?</div>
+        <div class="qmal">Q35 (Malayalam): Bootstrap Grid System എന്താണ്?</div>
+      </div>
+      <div class="ans">
+        <b>Answer (English):</b> A system of rows and columns (12-column layout) to build responsive layouts.<br>
+        <span class="mal"><b>Answer (Malayalam):</b> Rows/columns ഉപയോഗിച്ച് responsive ലെയൗട്ട് ഉണ്ടാക്കാൻ 12-column സിസ്റ്റം.</span>
+      </div>
+    </section>
+
+    <!-- Q36 -->
+    <section class="qa">
+      <div class="qtop">
+        <div class="qeng">Q36 (English): How many columns are in Bootstrap grid?</div>
+        <div class="qmal">Q36 (Malayalam): Bootstrap grid-ൽ എത്ര columns ഉണ്ട്?</div>
+      </div>
+      <div class="ans">
+        <b>Answer (English):</b> 12 columns.<br>
+        <span class="mal"><b>Answer (Malayalam):</b> 12 columns ഉണ്ട്.</span>
+      </div>
+    </section>
+
+    <!-- Q37 -->
+    <section class="qa">
+      <div class="qtop">
+        <div class="qeng">Q37 (English): What are breakpoints in Bootstrap?</div>
+        <div class="qmal">Q37 (Malayalam): Bootstrap breakpoints എന്താണ്?</div>
+      </div>
+      <div class="ans">
+        <b>Answer (English):</b> Screen width ranges (xs, sm, md, lg, xl, xxl) used to change layout at different sizes.<br>
+        <span class="mal"><b>Answer (Malayalam):</b> സ്ക്രീൻ വീതിയുടെ അടിസ്ഥാനത്തിൽ layout മാറ്റാൻ ഉള്ള named sizes (sm, md, lg, ...).</span>
+      </div>
+    </section>
+
+    <!-- Q38 -->
+    <section class="qa">
+      <div class="qtop">
+        <div class="qeng">Q38 (English): What is a Bootstrap Container?</div>
+        <div class="qmal">Q38 (Malayalam): Bootstrap Container എന്താണ്?</div>
+      </div>
+      <div class="ans">
+        <b>Answer (English):</b> A wrapper to align content, can be fixed-width (.container) or full-width (.container-fluid).<br>
+        <span class="mal"><b>Answer (Malayalam):</b> Content align ചെയ്യാൻ ഉപയോഗിക്കുന്ന wrapper; .container (fixed), .container-fluid (full width).</span>
+      </div>
+    </section>
+
+    <!-- Q39 -->
+    <section class="qa">
+      <div class="qtop">
+        <div class="qeng">Q39 (English): Difference between .container and .container-fluid?</div>
+        <div class="qmal">Q39 (Malayalam): .container vs .container-fluid വ്യത്യാസം?</div>
+      </div>
+      <div class="ans">
+        <b>Answer (English):</b> .container has fixed max width per breakpoint; .container-fluid spans full width of the viewport.<br>
+        <span class="mal"><b>Answer (Malayalam):</b> .container നിശ്ചിത വീതി ഉണ്ടാകും; .container-fluid സ്ക്രീൻ പൂർണ്ണവിഭാഗം ഉപയോഗിക്കും.</span>
+      </div>
+    </section>
+
+    <!-- Q40 -->
+    <section class="qa">
+      <div class="qtop">
+        <div class="qeng">Q40 (English): What is a Bootstrap Button class?</div>
+        <div class="qmal">Q40 (Malayalam): Bootstrap Button class എന്താണ്?</div>
+      </div>
+      <div class="ans">
+        <b>Answer (English):</b> Predefined classes like <code>btn</code>, <code>btn-primary</code>, <code>btn-success</code> to style buttons.<br>
+        <span class="mal"><b>Answer (Malayalam):</b> Button സ്റ്റൈലിനുള്ള class-കൾ: <code>btn</code>, <code>btn-primary</code> മുതലായവ.</span>
+      </div>
+    </section>
+
+    <!-- Q41 -->
+    <section class="qa">
+      <div class="qtop">
+        <div class="qeng">Q41 (English): What is a Bootstrap Navbar?</div>
+        <div class="qmal">Q41 (Malayalam): Bootstrap Navbar എന്താണ്?</div>
+      </div>
+      <div class="ans">
+        <b>Answer (English):</b> A responsive navigation bar component for branding and menus.<br>
+        <span class="mal"><b>Answer (Malayalam):</b> സുരക്ഷിതമായ നാവിഗേഷൻ ഹെഡർ; ബ്രാൻഡിംഗ്/മെനു കാണിക്കാൻ.</span>
+      </div>
+    </section>
+
+    <!-- Q42 -->
+    <section class="qa">
+      <div class="qtop">
+        <div class="qeng">Q42 (English): What is a Bootstrap Modal?</div>
+        <div class="qmal">Q42 (Malayalam): Bootstrap Modal എന്താണ്?</div>
+      </div>
+      <div class="ans">
+        <b>Answer (English):</b> A dialog box or popup window that appears above the page (uses higher z-index).<br>
+        <span class="mal"><b>Answer (Malayalam):</b> പേജിനു മുകളിൽ കാണുന്ന dialog/popup; സാധാരണയായി ഉയർന്ന z-index ഉപയോഗിക്കുന്നു.</span>
+      </div>
+    </section>
+
+    <!-- Q43 -->
+    <section class="qa">
+      <div class="qtop">
+        <div class="qeng">Q43 (English): What is a Bootstrap Card?</div>
+        <div class="qmal">Q43 (Malayalam): Bootstrap Card എന്താണ്?</div>
+      </div>
+      <div class="ans">
+        <b>Answer (English):</b> A flexible content container with padding, border, and optional header/footer.<br>
+        <span class="mal"><b>Answer (Malayalam):</b> Padding, border ഉള്ള flexible content box; header/footer ഉൾപ്പെടാം.</span>
+      </div>
+    </section>
+
+    <!-- Q44 -->
+    <section class="qa">
+      <div class="qtop">
+        <div class="qeng">Q44 (English): What is a Bootstrap Carousel?</div>
+        <div class="qmal">Q44 (Malayalam): Bootstrap Carousel എന്താണ്?</div>
+      </div>
+      <div class="ans">
+        <b>Answer (English):</b> A slideshow component for cycling through images or content.<br>
+        <span class="mal"><b>Answer (Malayalam):</b> Images/text slideshow കാണിക്കാൻ ഉപയോഗിക്കുന്ന component.</span>
+      </div>
+    </section>
+
+    <!-- Q45 -->
+    <section class="qa">
+      <div class="qtop">
+        <div class="qeng">Q45 (English): What is the difference between Bootstrap 4 and 5?</div>
+        <div class="qmal">Q45 (Malayalam): Bootstrap 4-നും 5-നും വ്യത്യാസം?</div>
+      </div>
+      <div class="ans">
+        <b>Answer (English):</b> Bootstrap 5 drops jQuery and uses plain JavaScript; it introduced new utilities and updated components.<br>
+        <span class="mal"><b>Answer (Malayalam):</b> Bootstrap 5-ൽ jQuery ഇല്ലാതായി; പുതിയ utilities ഉണ്ട്; component-കൾ നവീകരിച്ചു.</span>
+      </div>
+    </section>
+
+    <!-- Q46 -->
+    <section class="qa">
+      <div class="qtop">
+        <div class="qeng">Q46 (English): What is CDN in Bootstrap?</div>
+        <div class="qmal">Q46 (Malayalam): Bootstrap-ൽ CDN എന്താണ്?</div>
+      </div>
+      <div class="ans">
+        <b>Answer (English):</b> Content Delivery Network link to include Bootstrap files without downloading them locally.<br>
+        <span class="mal"><b>Answer (Malayalam):</b> Download ചെയ്യാതെ link വഴി Bootstrap ഫയലുകൾ ഉൾപ്പെടുത്താൻ ഉള്ള വഴി (CDN).</span>
+      </div>
+    </section>
+
+    <!-- Q47 -->
+    <section class="qa">
+      <div class="qtop">
+        <div class="qeng">Q47 (English): How to include Bootstrap in HTML?</div>
+        <div class="qmal">Q47 (Malayalam): HTML-ൽ Bootstrap എങ്ങനെ ചേർക്കാം?</div>
+      </div>
+      <div class="ans">
+        <b>Answer (English):</b> Use &lt;link&gt; for Bootstrap CSS in &lt;head&gt; and &lt;script&gt; for JS (from CDN or local files).<br>
+        <span class="mal"><b>Answer (Malayalam):</b> &lt;head&gt;-ൽ CSS &lt;link&gt; ചേർക്കുക; &lt;script&gt; ഫയലുകൾ &lt;/body&gt; ക്ക് മുമ്പ് ചേർക്കാം (CDN അല്ലെങ്കിൽ local).</span>
+      </div>
+    </section>
+
+    <!-- Q48 -->
+    <section class="qa">
+      <div class="qtop">
+        <div class="qeng">Q48 (English): What is semantic HTML?</div>
+        <div class="qmal">Q48 (Malayalam): Semantic HTML എന്താണ്?</div>
+      </div>
+      <div class="ans">
+        <b>Answer (English):</b> HTML tags that describe meaning (like &lt;header&gt;, &lt;footer&gt;, &lt;article&gt;).<br>
+        <span class="mal"><b>Answer (Malayalam):</b> ഉപയോഗത്തിന്റെ അർത്ഥം വ്യക്തമാക്കുന്ന ടാഗുകൾ (ഉദാ: &lt;header&gt;, &lt;article&gt;).</span>
+      </div>
+    </section>
+
+    <!-- Q49 -->
+    <section class="qa">
+      <div class="qtop">
+        <div class="qeng">Q49 (English): What is non-semantic HTML?</div>
+        <div class="qmal">Q49 (Malayalam): Non-semantic HTML എന്താണ്?</div>
+      </div>
+      <div class="ans">
+        <b>Answer (English):</b> Tags that don't convey meaning, like &lt;div&gt; and &lt;span&gt;.<br>
+        <span class="mal"><b>Answer (Malayalam):</b> അർത്ഥം വ്യക്തമാക്കാത്ത ടാഗുകൾ — &lt;div&gt;, &lt;span&gt; മുതലായവ.</span>
+      </div>
+    </section>
+
+    <!-- Q50 -->
+    <section class="qa">
+      <div class="qtop">
+        <div class="qeng">Q50 (English): What are forms in HTML?</div>
+        <div class="qmal">Q50 (Malayalam): HTML forms എന്താണ്?</div>
+      </div>
+      <div class="ans">
+        <b>Answer (English):</b> Used to collect user input using elements like &lt;input&gt;, &lt;textarea&gt;, &lt;button&gt;.<br>
+        <span class="mal"><b>Answer (Malayalam):</b> User input എടുത്ത് സേവർക്ക് അയക്കാൻ forms ഉപയോഗിക്കുന്നു (&lt;input&gt;, &lt;textarea&gt;).</span>
+      </div>
+    </section>
+
+    <!-- Q51 -->
+    <section class="qa">
+      <div class="qtop">
+        <div class="qeng">Q51 (English): What are input types in HTML5?</div>
+        <div class="qmal">Q51 (Malayalam): HTML5 input types എന്തെല്ലാം?</div>
+      </div>
+      <div class="ans">
+        <b>Answer (English):</b> text, number, email, password, date, file, checkbox, radio, and more.<br>
+        <span class="mal"><b>Answer (Malayalam):</b> text, number, email, password, date, file, checkbox, radio മുതലായവ.</span>
+      </div>
+    </section>
+
+    <!-- Q52 -->
+    <section class="qa">
+      <div class="qtop">
+        <div class="qeng">Q52 (English): Difference between &lt;thead&gt;, &lt;tbody&gt;, &lt;tfoot&gt;?</div>
+        <div class="qmal">Q52 (Malayalam): &lt;thead&gt;, &lt;tbody&gt;, &lt;tfoot&gt; വ്യത്യാസം?</div>
+      </div>
+      <div class="ans">
+        <b>Answer (English):</b> &lt;thead&gt; contains table header rows; &lt;tbody&gt; the body rows; &lt;tfoot&gt; footer rows (for summaries/footers).<br>
+        <span class="mal"><b>Answer (Malayalam):</b> &lt;thead&gt; മേധാവി വരികൾ; &lt;tbody&gt; പ്രധാന ഉള്ളടക്കം; &lt;tfoot&gt; അടിക്കുറിപ്പുകൾ/ഫൂട്ടർ.</span>
+      </div>
+    </section>
+
+    <!-- Q53 -->
+    <section class="qa">
+      <div class="qtop">
+        <div class="qeng">Q53 (English): What are inline styles?</div>
+        <div class="qmal">Q53 (Malayalam): Inline styles എന്താണ്?</div>
+      </div>
+      <div class="ans">
+        <b>Answer (English):</b> CSS written inside an element's <code>style</code> attribute.<br>
+        <span class="mal"><b>Answer (Malayalam):</b> എലമെന്റിന്റെ <code>style</code> attribute-ൽ നേരിട്ട് എഴുതിയ CSS ആണ്.</span>
+      </div>
+    </section>
+
+    <!-- Q54 -->
+    <section class="qa">
+      <div class="qtop">
+        <div class="qeng">Q54 (English): Difference between relative URL and absolute URL?</div>
+        <div class="qmal">Q54 (Malayalam): Relative URL-നും Absolute URL-നും വ്യത്യാസം?</div>
+      </div>
+      <div class="ans">
+        <b>Answer (English):</b> Relative URL is path based on current page; Absolute URL is the full web address including protocol and domain.<br>
+        <span class="mal"><b>Answer (Malayalam):</b> Relative = ഇപ്പോഴുള്ള പേജിനെ ആസ്പദമാക്കി എഴുതുന്ന പാത്ത്; Absolute = full URL (https://...).</span>
+      </div>
+    </section>
+
+    <!-- Q55 -->
+    <section class="qa">
+      <div class="qtop">
+        <div class="qeng">Q55 (English): What is a favicon?</div>
+        <div class="qmal">Q55 (Malayalam): favicon എന്താണ്?</div>
+      </div>
+      <div class="ans">
+        <b>Answer (English):</b> The small icon shown in the browser tab (added via <code>&lt;link rel="icon"&gt;</code>).<br>
+        <span class="mal"><b>Answer (Malayalam):</b> Browser tab-ൽ കാണുന്ന ചെറിയ ഐക്കൺ; <code>&lt;link rel="icon"&gt;</code> ഉപയോഗിച്ച് ചേർക്കാം.</span>
+      </div>
+    </section>
+
+    <!-- Q56 -->
+    <section class="qa">
+      <div class="qtop">
+        <div class="qeng">Q56 (English): What is the difference between &lt;link&gt; and &lt;a&gt;?</div>
+        <div class="qmal">Q56 (Malayalam): &lt;link&gt;-നും &lt;a&gt;-നും വ്യത്യാസം?</div>
+      </div>
+      <div class="ans">
+        <b>Answer (English):</b> &lt;link&gt; connects external resources (like CSS) in the document head; &lt;a&gt; creates clickable hyperlinks in the body.<br>
+        <span class="mal"><b>Answer (Malayalam):</b> &lt;link&gt; head-ൽ external resource ചേർക്കാൻ; &lt;a&gt; ബോഡിയിൽ ക്ലിക്കുചെയ്യാവുന്ന link ഉണ്ടാക്കാൻ.</span>
+      </div>
+    </section>
+
+    <!-- Q57 -->
+    <section class="qa">
+      <div class="qtop">
+        <div class="qeng">Q57 (English): What is semantic vs non-semantic example summary?</div>
+        <div class="qmal">Q57 (Malayalam): Semantic vs Non-semantic സംക്ഷേപം (ഉദാഹരണം)?</div>
+      </div>
+      <div class="ans">
+        <b>Answer (English):</b> Semantic tags (like &lt;header&gt;, &lt;article&gt;) describe meaning; non-semantic (like &lt;div&gt;, &lt;span&gt;) do not.<br>
+        <span class="mal"><b>Answer (Malayalam):</b> Semantic ടാഗുകൾ ഉള്ളടക്കത്തിന്റെ അർത്ഥം വ്യക്തമാക്കും; non-semantic ടാഗുകൾ പ്ലെയിൻ structure-ക്കാണ് മാത്രം.</span>
+      </div>
+    </section>
+
+  </main>
+</body>
+</html>
