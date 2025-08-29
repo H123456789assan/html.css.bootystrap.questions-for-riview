@@ -1,0 +1,1 @@
+I am hassan ziyad. I am coming kasargod from kerala. my qualification is plustwo bio science then i started to learn coding by three weeks i have completed my foundation on html , css and bootstrap now i am going to choose a domain. i am 18 year old now  
